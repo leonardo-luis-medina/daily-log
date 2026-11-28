@@ -528,3 +528,9 @@ Updated automatically, 2-4 times a day, at random hours, via GitHub Actions.
 **Luke 14:19**
 
 > Another said, ‘I have bought five yoke of oxen, and I am going out to examine them. Please excuse me.’
+
+## 2026-11-28 20:42 UTC
+
+**Genesis 10:12**
+
+> and Resen, which is between Nineveh and the great city Calah.
