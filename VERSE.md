@@ -534,3 +534,9 @@ Updated automatically, 2-4 times a day, at random hours, via GitHub Actions.
 **Genesis 10:12**
 
 > and Resen, which is between Nineveh and the great city Calah.
+
+## 2026-11-30 10:58 UTC
+
+**1 Samuel 9:26**
+
+> They got up at dawn and Samuel called to Saul on the roof, “Get up, so I can send you on your way.” So Saul got up and the two of them—he and Samuel—went outside.
