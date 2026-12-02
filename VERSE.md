@@ -540,3 +540,9 @@ Updated automatically, 2-4 times a day, at random hours, via GitHub Actions.
 **1 Samuel 9:26**
 
 > They got up at dawn and Samuel called to Saul on the roof, “Get up, so I can send you on your way.” So Saul got up and the two of them—he and Samuel—went outside.
+
+## 2026-12-02 13:30 UTC
+
+**Jeremiah 21:13**
+
+> Listen, you who sit enthroned above the valley on a rocky plateau. I am opposed to you,’ says the Lord. ‘You boast, “No one can swoop down on us. No one can penetrate into our places of refuge.”
