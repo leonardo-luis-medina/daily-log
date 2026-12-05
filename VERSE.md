@@ -546,3 +546,9 @@ Updated automatically, 2-4 times a day, at random hours, via GitHub Actions.
 **Jeremiah 21:13**
 
 > Listen, you who sit enthroned above the valley on a rocky plateau. I am opposed to you,’ says the Lord. ‘You boast, “No one can swoop down on us. No one can penetrate into our places of refuge.”
+
+## 2026-12-05 01:30 UTC
+
+**Deuteronomy 12:6**
+
+> And there you must take your burnt offerings, your sacrifices, your tithes, the personal offerings you have prepared, your votive offerings, your freewill offerings, and the firstborn of your herds and flocks.
