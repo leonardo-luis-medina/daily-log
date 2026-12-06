@@ -552,3 +552,9 @@ Updated automatically, 2-4 times a day, at random hours, via GitHub Actions.
 **Deuteronomy 12:6**
 
 > And there you must take your burnt offerings, your sacrifices, your tithes, the personal offerings you have prepared, your votive offerings, your freewill offerings, and the firstborn of your herds and flocks.
+
+## 2026-12-06 18:29 UTC
+
+**Isaiah 59:12**
+
+> For you are aware of our many rebellious deeds, and our sins testify against us; indeed, we are aware of our rebellious deeds; we know our sins all too well.
