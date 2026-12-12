@@ -564,3 +564,9 @@ Updated automatically, 2-4 times a day, at random hours, via GitHub Actions.
 **Genesis 4:9**
 
 > Then the Lord said to Cain, “Where is your brother Abel?” And he replied, “I don’t know! Am I my brother’s guardian?”
+
+## 2026-12-12 11:41 UTC
+
+**Numbers 16:47**
+
+> So Aaron did as Moses commanded and ran into the middle of the assembly, where the plague was just beginning among the people. So he placed incense on the coals and made atonement for the people.
