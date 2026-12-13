@@ -570,3 +570,9 @@ Updated automatically, 2-4 times a day, at random hours, via GitHub Actions.
 **Numbers 16:47**
 
 > So Aaron did as Moses commanded and ran into the middle of the assembly, where the plague was just beginning among the people. So he placed incense on the coals and made atonement for the people.
+
+## 2026-12-13 18:48 UTC
+
+**Leviticus 11:1**
+
+> The Lord spoke to Moses and Aaron, saying to them,
