@@ -582,3 +582,9 @@ Updated automatically, 2-4 times a day, at random hours, via GitHub Actions.
 **Jeremiah 5:21**
 
 > Tell them: ‘Hear this, you foolish people who have no understanding, who have eyes but do not discern, who have ears but do not perceive:
+
+## 2026-12-17 20:55 UTC
+
+**Ezekiel 20:4**
+
+> Are you willing to pronounce judgment on them? Are you willing to pronounce judgment, son of man? Then confront them with the abominable practices of their fathers,
