@@ -576,3 +576,9 @@ Updated automatically, 2-4 times a day, at random hours, via GitHub Actions.
 **Leviticus 11:1**
 
 > The Lord spoke to Moses and Aaron, saying to them,
+
+## 2026-12-17 09:32 UTC
+
+**Jeremiah 5:21**
+
+> Tell them: ‘Hear this, you foolish people who have no understanding, who have eyes but do not discern, who have ears but do not perceive:
