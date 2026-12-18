@@ -588,3 +588,9 @@ Updated automatically, 2-4 times a day, at random hours, via GitHub Actions.
 **Ezekiel 20:4**
 
 > Are you willing to pronounce judgment on them? Are you willing to pronounce judgment, son of man? Then confront them with the abominable practices of their fathers,
+
+## 2026-12-18 13:37 UTC
+
+**Genesis 38:16**
+
+> He turned aside to her along the road and said, “Come, please, I want to sleep with you.” (He did not realize it was his daughter-in-law.) She asked, “What will you give me so that you may sleep with me?”
