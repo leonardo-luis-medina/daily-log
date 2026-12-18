@@ -594,3 +594,9 @@ Updated automatically, 2-4 times a day, at random hours, via GitHub Actions.
 **Genesis 38:16**
 
 > He turned aside to her along the road and said, “Come, please, I want to sleep with you.” (He did not realize it was his daughter-in-law.) She asked, “What will you give me so that you may sleep with me?”
+
+## 2026-12-18 18:36 UTC
+
+**Numbers 1:21**
+
+> Those of them who were numbered from the tribe of Reuben were 46,500.
