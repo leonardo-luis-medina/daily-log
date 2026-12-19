@@ -606,3 +606,9 @@ Updated automatically, 2-4 times a day, at random hours, via GitHub Actions.
 **Psalms 81:7**
 
 > In your distress you called out and I rescued you. I answered you from a dark thundercloud. I tested you at the waters of Meribah. (Selah)
+
+## 2026-12-19 13:49 UTC
+
+**Matthew 17:24**
+
+> After they arrived in Capernaum, the collectors of the temple tax came to Peter and said, “Your teacher pays the double drachma tax, doesn’t he?”
