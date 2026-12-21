@@ -624,3 +624,9 @@ Updated automatically, 2-4 times a day, at random hours, via GitHub Actions.
 **Habakkuk 3:14**
 
 > You pierce the heads of his warriors with a spear. They storm forward to scatter us; they shout with joy as if they were plundering the poor with no opposition.
+
+## 2026-12-21 00:09 UTC
+
+**John 14:10**
+
+> Do you not believe that I am in the Father, and the Father is in me? The words that I say to you, I do not speak on my own initiative, but the Father residing in me performs his miraculous deeds.
