@@ -648,3 +648,9 @@ Updated automatically, 2-4 times a day, at random hours, via GitHub Actions.
 **Isaiah 2:2**
 
 > In future days the mountain of the Lord’s temple will endure as the most important of mountains and will be the most prominent of hills. All the nations will stream to it;
+
+## 2026-12-26 20:01 UTC
+
+**Psalms 110:3**
+
+> Your people willingly follow you when you go into battle. On the holy hills at sunrise the dew of your youth belongs to you.
