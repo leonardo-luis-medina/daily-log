@@ -642,3 +642,9 @@ Updated automatically, 2-4 times a day, at random hours, via GitHub Actions.
 **2 Samuel 20:24**
 
 > Adoniram was supervisor of the work crews. Jehoshaphat son of Ahilud was the secretary.
+
+## 2026-12-26 02:44 UTC
+
+**Isaiah 2:2**
+
+> In future days the mountain of the Lord’s temple will endure as the most important of mountains and will be the most prominent of hills. All the nations will stream to it;
