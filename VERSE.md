@@ -660,3 +660,9 @@ Updated automatically, 2-4 times a day, at random hours, via GitHub Actions.
 **1 Samuel 3:20**
 
 > All Israel from Dan to Beer Sheba realized that Samuel was confirmed as a prophet of the Lord.
+
+## 2026-12-27 19:24 UTC
+
+**2 Chronicles 17:12**
+
+> Jehoshaphat’s power kept increasing. He built fortresses and storage cities throughout Judah.
