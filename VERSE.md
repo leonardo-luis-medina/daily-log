@@ -672,3 +672,9 @@ Updated automatically, 2-4 times a day, at random hours, via GitHub Actions.
 **2 Chronicles 7:5**
 
 > King Solomon sacrificed 22,000 cattle and 120,000 sheep. Then the king and all the people dedicated God’s temple.
+
+## 2027-01-01 10:39 UTC
+
+**Judges 6:16**
+
+> The Lord said to him, “Ah, but I will be with you! You will strike down the whole Midianite army.”
