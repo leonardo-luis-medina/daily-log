@@ -678,3 +678,9 @@ Updated automatically, 2-4 times a day, at random hours, via GitHub Actions.
 **Judges 6:16**
 
 > The Lord said to him, “Ah, but I will be with you! You will strike down the whole Midianite army.”
+
+## 2027-01-02 07:28 UTC
+
+**Deuteronomy 16:21**
+
+> You must not plant any kind of tree as a sacred Asherah pole near the altar of the Lord your God which you build for yourself.
